@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm an Aspiring Data Analyst 👋
 
-<!--
-**KomalPal05/KomalPal05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub portfolio!
 
-Here are some ideas to get you started:
+I am an aspiring Data Analyst interested in transforming raw data into meaningful insights through SQL, Excel and Power BI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+
+- SQL & MySQL
+- Microsoft Excel
+- PivotTables & PivotCharts
+- Microsoft Power BI
+- Data Analysis
+- Data Visualization
+- Business Reporting
+
+## Featured Projects
+
+### 1. Pizza Sales Analysis | SQL
+Analyzed pizza sales data using 13 SQL queries covering revenue, order distribution, product performance and sales trends.
+
+### 2. E-commerce Sales Dashboard | Excel
+Developed an Excel dashboard using PivotTables to explore sales performance and present business information.
+
+### 3. Customer Churn Analysis | Power BI
+Created an interactive Power BI dashboard to explore customer churn patterns and customer retention insights.
+
+## Career Interests
+
+- Data Analyst Internships
+- Entry-Level Data Analyst Roles
+- Remote Data Analytics Opportunities
+
+Thank you for visiting my portfolio!
